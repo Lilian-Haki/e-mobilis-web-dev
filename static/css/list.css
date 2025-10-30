@@ -1,0 +1,17 @@
+h2{
+    color: green;
+}
+h3{
+    color: olive;
+}
+ol{
+    margin-left: 30px;
+    font-style: italic;
+    color: coral;
+}
+
+ul{
+    display: flex;
+    color: darkorange;
+    justify-content: space-evenly;
+}

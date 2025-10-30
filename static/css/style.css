@@ -1,0 +1,41 @@
+h2{
+    text-align: center;
+    color: chocolate;
+}
+td,th{
+    border: 1px solid;
+    padding: 10px;
+}
+table{
+    background-color: lavender;
+    border-collapse: collapse;
+    width: 70%;
+    align-self: center;
+}
+th{
+    color: olive;
+}
+td{
+    color: grey;
+}
+.cars{
+    background-color: burlywood;
+    padding: 20px;
+    margin: 20px;
+    font-family: 'Consolas', 'Menlo', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', monospace;
+    border: 2px dotted brown;
+    text-align: center;
+    color: orange;
+}
+.fruits{
+    background-color: #3da33d;
+    padding: 25px;
+    margin: 15px;
+    border: 3px solid chartreuse;
+}
+#computers{
+       background-color: #c14796;
+    padding: 25px;
+    margin: 15px;
+    border: 3px solid #53044d;
+}
